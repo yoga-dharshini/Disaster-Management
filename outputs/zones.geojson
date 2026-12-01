@@ -1,0 +1,324 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.214,
+              12.972
+            ],
+            [
+              80.229,
+              12.972
+            ],
+            [
+              80.229,
+              12.986
+            ],
+            [
+              80.214,
+              12.986
+            ],
+            [
+              80.214,
+              12.972
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z1-Velachery",
+        "name": "Velachery Lake & Buckingham Canal Basin",
+        "gcc_zone": "Zone 13 (Adyar) / Ward 177-179 approx",
+        "boundary_note": "Synthetic AOI near OSM Nominatim Velachery reference node/14306417136; not a GCC boundary.",
+        "osm_reference": "node/14306417136",
+        "priority_rank": 1,
+        "flood_fraction": 1.0,
+        "unique_objects_count": 3,
+        "counts_by_class": {
+          "person": 1,
+          "building": 1,
+          "road_segment": 1
+        },
+        "people_detected": 1,
+        "people_in_water": 1,
+        "people_stranded": 0,
+        "estimated_population_at_risk": 18500,
+        "damaged_buildings": 1,
+        "damaged_roads": 1,
+        "severity_score": 0.94,
+        "inaccessibility_score": 1.0,
+        "critical_facility_exposure": 0.95,
+        "accessible_routes_available": false,
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.217,
+              13.01
+            ],
+            [
+              80.232,
+              13.01
+            ],
+            [
+              80.232,
+              13.023
+            ],
+            [
+              80.217,
+              13.023
+            ],
+            [
+              80.217,
+              13.01
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z2-Adyar-Saidapet",
+        "name": "Adyar Riverfront & Saidapet Causeway",
+        "gcc_zone": "Zone 10 (Kodambakkam) / Zone 13 approx",
+        "boundary_note": "Synthetic AOI within OSM Zone 13 Adyar relation/7880736; not the relation boundary.",
+        "osm_reference": "relation/7880736",
+        "priority_rank": 4,
+        "flood_fraction": 0.5,
+        "unique_objects_count": 3,
+        "counts_by_class": {
+          "vehicle": 1,
+          "building": 1,
+          "person": 1
+        },
+        "people_detected": 1,
+        "people_in_water": 1,
+        "people_stranded": 0,
+        "estimated_population_at_risk": 9315,
+        "damaged_buildings": 1,
+        "damaged_roads": 0,
+        "severity_score": 0.595,
+        "inaccessibility_score": 0.65,
+        "critical_facility_exposure": 0.675,
+        "accessible_routes_available": true,
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.205,
+              12.935
+            ],
+            [
+              80.221,
+              12.935
+            ],
+            [
+              80.221,
+              12.949
+            ],
+            [
+              80.205,
+              12.949
+            ],
+            [
+              80.205,
+              12.935
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z3-Pallikaranai",
+        "name": "Pallikaranai Marsh & OMR Lowland",
+        "gcc_zone": "Zone 14 (Perungudi) / Ward 188-191 approx",
+        "boundary_note": "Synthetic AOI near OSM Nominatim Pallikaranai reference node/964604382; not a GCC boundary.",
+        "osm_reference": "node/964604382",
+        "priority_rank": 3,
+        "flood_fraction": 0.8718,
+        "unique_objects_count": 2,
+        "counts_by_class": {
+          "vehicle": 1,
+          "building": 1
+        },
+        "people_detected": 0,
+        "people_in_water": 0,
+        "people_stranded": 0,
+        "estimated_population_at_risk": 11049,
+        "damaged_buildings": 1,
+        "damaged_roads": 0,
+        "severity_score": 0.7095,
+        "inaccessibility_score": 0.65,
+        "critical_facility_exposure": 0.7792,
+        "accessible_routes_available": true,
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.08,
+              12.911
+            ],
+            [
+              80.096,
+              12.911
+            ],
+            [
+              80.096,
+              12.925
+            ],
+            [
+              80.08,
+              12.925
+            ],
+            [
+              80.08,
+              12.911
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z4-Mudichur-Tambaram",
+        "name": "Mudichur-Tambaram Chembarambakkam Outflow",
+        "gcc_zone": "Tambaram Corp / Mudichur approx",
+        "boundary_note": "Synthetic AOI near OSM Nominatim Mudichur reference node/306118067; not a GCC boundary.",
+        "osm_reference": "node/306118067",
+        "priority_rank": 2,
+        "flood_fraction": 1.0,
+        "unique_objects_count": 2,
+        "counts_by_class": {
+          "road_segment": 1,
+          "person": 1
+        },
+        "people_detected": 1,
+        "people_in_water": 1,
+        "people_stranded": 0,
+        "estimated_population_at_risk": 14800,
+        "damaged_buildings": 0,
+        "damaged_roads": 1,
+        "severity_score": 0.905,
+        "inaccessibility_score": 1.0,
+        "critical_facility_exposure": 0.9,
+        "accessible_routes_available": false,
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.187,
+              13.066
+            ],
+            [
+              80.203,
+              13.066
+            ],
+            [
+              80.203,
+              13.08
+            ],
+            [
+              80.187,
+              13.08
+            ],
+            [
+              80.187,
+              13.066
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z5-Cooum-Koyambedu",
+        "name": "Cooum River & Koyambedu Market Corridor",
+        "gcc_zone": "Zone 8 (Anna Nagar) / Zone 10 approx",
+        "boundary_note": "Synthetic AOI near OSM Nominatim Koyambedu reference node/14074374537; not a GCC boundary.",
+        "osm_reference": "node/14074374537",
+        "priority_rank": 5,
+        "flood_fraction": 0.0,
+        "unique_objects_count": 2,
+        "counts_by_class": {
+          "building": 1,
+          "vehicle": 1
+        },
+        "people_detected": 0,
+        "people_in_water": 0,
+        "people_stranded": 0,
+        "estimated_population_at_risk": 2250,
+        "damaged_buildings": 0,
+        "damaged_roads": 0,
+        "severity_score": 0.0,
+        "inaccessibility_score": 0.235,
+        "critical_facility_exposure": 0.2625,
+        "accessible_routes_available": true,
+        "data_origin": "synthetic"
+      }
+    }
+  ]
+}

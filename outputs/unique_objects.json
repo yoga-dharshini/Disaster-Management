@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    }
+  },
+  "total_detection_records": 18,
+  "total_unique_objects": 12,
+  "unique_counts_by_class": {
+    "person": 3,
+    "building": 4,
+    "road_segment": 2,
+    "vehicle": 3
+  },
+  "unique_objects": [
+    {
+      "track_id": "P-001",
+      "class": "person",
+      "frames_observed": [
+        0,
+        1,
+        2
+      ],
+      "observation_count": 3,
+      "mean_lat": 12.9783985,
+      "mean_lon": 80.2217054,
+      "zone_id": "Z1-Velachery",
+      "status": "in_water",
+      "damage_level": null,
+      "max_confidence": 0.7204,
+      "small_object_flag": true
+    },
+    {
+      "track_id": "B-001",
+      "class": "building",
+      "frames_observed": [
+        2
+      ],
+      "observation_count": 1,
+      "mean_lat": 12.9782016,
+      "mean_lon": 80.2220079,
+      "zone_id": "Z1-Velachery",
+      "status": null,
+      "damage_level": "major",
+      "max_confidence": 0.8533,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "R-001",
+      "class": "road_segment",
+      "frames_observed": [
+        2
+      ],
+      "observation_count": 1,
+      "mean_lat": 12.9780033,
+      "mean_lon": 80.2214056,
+      "zone_id": "Z1-Velachery",
+      "status": null,
+      "damage_level": "major",
+      "max_confidence": 0.7662,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "V-001",
+      "class": "vehicle",
+      "frames_observed": [
+        3
+      ],
+      "observation_count": 1,
+      "mean_lat": 13.0166546,
+      "mean_lon": 80.2242522,
+      "zone_id": "Z2-Adyar-Saidapet",
+      "status": "submerged",
+      "damage_level": null,
+      "max_confidence": 0.812,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "B-002",
+      "class": "building",
+      "frames_observed": [
+        4
+      ],
+      "observation_count": 1,
+      "mean_lat": 13.0160949,
+      "mean_lon": 80.2241036,
+      "zone_id": "Z2-Adyar-Saidapet",
+      "status": null,
+      "damage_level": "minor",
+      "max_confidence": 0.8538,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "P-002",
+      "class": "person",
+      "frames_observed": [
+        5
+      ],
+      "observation_count": 1,
+      "mean_lat": 13.0163489,
+      "mean_lon": 80.2248584,
+      "zone_id": "Z2-Adyar-Saidapet",
+      "status": "in_water",
+      "damage_level": null,
+      "max_confidence": 0.7204,
+      "small_object_flag": true
+    },
+    {
+      "track_id": "V-002",
+      "class": "vehicle",
+      "frames_observed": [
+        6
+      ],
+      "observation_count": 1,
+      "mean_lat": 12.9422018,
+      "mean_lon": 80.2127504,
+      "zone_id": "Z3-Pallikaranai",
+      "status": "submerged",
+      "damage_level": null,
+      "max_confidence": 0.816,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "B-003",
+      "class": "building",
+      "frames_observed": [
+        8
+      ],
+      "observation_count": 1,
+      "mean_lat": 12.9417856,
+      "mean_lon": 80.2132844,
+      "zone_id": "Z3-Pallikaranai",
+      "status": null,
+      "damage_level": "minor",
+      "max_confidence": 0.8542,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "R-002",
+      "class": "road_segment",
+      "frames_observed": [
+        9
+      ],
+      "observation_count": 1,
+      "mean_lat": 12.9182438,
+      "mean_lon": 80.0878822,
+      "zone_id": "Z4-Mudichur-Tambaram",
+      "status": null,
+      "damage_level": "major",
+      "max_confidence": 0.7661,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "P-003",
+      "class": "person",
+      "frames_observed": [
+        10,
+        11
+      ],
+      "observation_count": 2,
+      "mean_lat": 12.9177639,
+      "mean_lon": 80.0882937,
+      "zone_id": "Z4-Mudichur-Tambaram",
+      "status": "in_water",
+      "damage_level": null,
+      "max_confidence": 0.735,
+      "small_object_flag": true
+    },
+    {
+      "track_id": "B-004",
+      "class": "building",
+      "frames_observed": [
+        12,
+        13
+      ],
+      "observation_count": 2,
+      "mean_lat": 13.0728421,
+      "mean_lon": 80.1948689,
+      "zone_id": "Z5-Cooum-Koyambedu",
+      "status": null,
+      "damage_level": "none",
+      "max_confidence": 0.8531,
+      "small_object_flag": false
+    },
+    {
+      "track_id": "V-003",
+      "class": "vehicle",
+      "frames_observed": [
+        12,
+        13,
+        14
+      ],
+      "observation_count": 3,
+      "mean_lat": 13.0731498,
+      "mean_lon": 80.1952142,
+      "zone_id": "Z5-Cooum-Koyambedu",
+      "status": "clear",
+      "damage_level": null,
+      "max_confidence": 0.8092,
+      "small_object_flag": false
+    }
+  ]
+}

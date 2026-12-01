@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    }
+  },
+  "georeferencing_accuracy": {
+    "num_gcps": 8,
+    "mean_error_m": 1.2092,
+    "median_error_m": 1.1479,
+    "rmse_m": 1.3811,
+    "p90_error_m": 2.1608,
+    "p95_error_m": 2.2368,
+    "max_error_m": 2.3128,
+    "target_threshold_m": 10.0,
+    "passes_target": true,
+    "by_nav_source": {
+      "GPS": {
+        "nav_source": "GPS",
+        "num_gcps": 3,
+        "mean_error_m": 1.2043,
+        "median_error_m": 1.2719,
+        "rmse_m": 1.2111,
+        "p90_error_m": 1.308,
+        "max_error_m": 1.317,
+        "passes_target": true
+      },
+      "NavIC": {
+        "nav_source": "NavIC",
+        "num_gcps": 3,
+        "mean_error_m": 1.1277,
+        "median_error_m": 0.8565,
+        "rmse_m": 1.4293,
+        "p90_error_m": 2.0216,
+        "max_error_m": 2.3128,
+        "passes_target": true
+      },
+      "NavIC+GPS": {
+        "nav_source": "NavIC+GPS",
+        "num_gcps": 1,
+        "mean_error_m": 0.5823,
+        "median_error_m": 0.5823,
+        "rmse_m": 0.5823,
+        "p90_error_m": 0.5823,
+        "max_error_m": 0.5823,
+        "passes_target": true
+      },
+      "multi-GNSS": {
+        "nav_source": "multi-GNSS",
+        "num_gcps": 1,
+        "mean_error_m": 2.0956,
+        "median_error_m": 2.0956,
+        "rmse_m": 2.0956,
+        "p90_error_m": 2.0956,
+        "max_error_m": 2.0956,
+        "passes_target": true
+      }
+    },
+    "data_origin": "synthetic",
+    "simulation_note": "Evaluated on synthetic GCPs using simulated NavIC/GNSS noise; simulation only, not NavIC field performance.",
+    "per_gcp_errors_m": {
+      "GCP-OBJ-3-F2": 0.8565,
+      "GCP-OBJ-5-F3": 0.5823,
+      "GCP-OBJ-8-F6": 0.2138,
+      "GCP-OBJ-9-F8": 2.3128,
+      "GCP-OBJ-11-F9": 2.0956,
+      "GCP-OBJ-14-F12": 1.317,
+      "GCP-OBJ-15-F12": 1.0239,
+      "GCP-OBJ-14-F14": 1.2719
+    }
+  },
+  "uncertainty_and_gsd": {
+    "mean_gsd_cm": 9.02,
+    "min_gsd_cm": 8.31,
+    "max_gsd_cm": 9.84,
+    "mean_pos_error_est_m": 2.2,
+    "small_object_detections": 6,
+    "small_object_threshold_px": "< 12 px min dimension or < 120 px^2"
+  },
+  "tracking_summary": {
+    "total_detection_records": 18,
+    "total_unique_objects": 12,
+    "unique_counts_by_class": {
+      "person": 3,
+      "building": 4,
+      "road_segment": 2,
+      "vehicle": 3
+    }
+  },
+  "flight_plausibility": {
+    "max_allowed_speed_mps": 20.0,
+    "num_missions": 5,
+    "max_intra_mission_speed_mps": 9.75,
+    "all_missions_plausible": true,
+    "missions": {
+      "M-01": {
+        "frame_ids": [
+          0,
+          1,
+          2
+        ],
+        "max_speed_mps": 9.11
+      },
+      "M-02": {
+        "frame_ids": [
+          3,
+          4,
+          5
+        ],
+        "max_speed_mps": 9.05
+      },
+      "M-03": {
+        "frame_ids": [
+          6,
+          7,
+          8
+        ],
+        "max_speed_mps": 9.44
+      },
+      "M-04": {
+        "frame_ids": [
+          9,
+          10,
+          11
+        ],
+        "max_speed_mps": 8.99
+      },
+      "M-05": {
+        "frame_ids": [
+          12,
+          13,
+          14
+        ],
+        "max_speed_mps": 9.75
+      }
+    },
+    "split_events": [
+      {
+        "from_frame": 8,
+        "to_frame": 9,
+        "distance_m": 13826.4,
+        "dt_s": 596.0,
+        "implied_speed_mps": 23.2,
+        "action": "Split into separate sortie M4 (exceeded 20.0 m/s)"
+      },
+      {
+        "from_frame": 11,
+        "to_frame": 12,
+        "distance_m": 20707.7,
+        "dt_s": 596.0,
+        "implied_speed_mps": 34.7,
+        "action": "Split into separate sortie M5 (exceeded 20.0 m/s)"
+      }
+    ]
+  },
+  "satellite_evaluation": {
+    "source_label": "synthetic_chennai_sar_change_detection (Sentinel-1-like VV + Sentinel-2-like NDWI)",
+    "flood_area_km2": 2.4191,
+    "eval_iou_vs_truth": 0.9281,
+    "per_zone_flood_fraction": {
+      "Z1-Velachery": 1.0,
+      "Z2-Adyar-Saidapet": 0.5,
+      "Z3-Pallikaranai": 0.8718,
+      "Z4-Mudichur-Tambaram": 1.0,
+      "Z5-Cooum-Koyambedu": 0.0
+    }
+  },
+  "edge_budget": {
+    "model_name": "EdgeMorphCC-Detector",
+    "model_version": "1.1.0",
+    "model_size_kb": 12.47,
+    "backend": "edge_numpy_morph_cc_v1.1",
+    "total_frames": 15,
+    "processed_frames": 15,
+    "frame_skip": 1,
+    "downscale_factor": 1.0,
+    "total_inference_ms": 2766.26,
+    "mean_latency_ms": 184.42,
+    "effective_fps": 5.42,
+    "process_rss_mb": 203.5,
+    "peak_alloc_mb": 16.79
+  },
+  "video_exports": {
+    "mp4_path": "annotated_uav.mp4",
+    "mp4_status": "H.264 MP4 encoded with imageio-ffmpeg (83570 bytes)",
+    "fps": 2.0
+  },
+  "map_exports": {
+    "snapshot_path": "chennai_map_snapshot.png"
+  }
+}

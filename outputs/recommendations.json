@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    }
+  },
+  "recommendations": [
+    {
+      "zone_id": "Z1-Velachery",
+      "priority_rank": 1,
+      "score": 0.972,
+      "evidence": [
+        "Sentinel-1 SAR flood extent covers 100.0% of Z1-Velachery (~18,500 residents exposed).",
+        "UAV tracked 3 unique object(s): 1 person(s) (1 in_water, 0 stranded), 1 damaged building(s), 1 damaged road segment(s).",
+        "Critical facility exposure=0.95; exposed: Velachery GCC Relief Centre & PHC (relief_centre).",
+        "OSM/Chennai routing: SUBWAY/CAUSEWAY BLOCKED \u2014 elevated staging + boat insertion."
+      ],
+      "recommended_action": "Dispatch TN SDRF/NDRF inflatable boats from elevated staging 'Velachery Bypass Elevated Junction' to evacuate in-water/stranded residents; deploy CMWSSB dewatering pumps and stage 108 ambulance.",
+      "resources": [
+        {
+          "type": "sdrf_ndrf_team",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "gcc_relief_team",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "cmwssb_pump_team",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "medical_unit",
+          "qty": 1,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "inflatable_boat",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "ambulance_108",
+          "qty": 1,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        }
+      ],
+      "access_route": "TNSDMA / TN SDRF & Fire-Rescue OMR Base -> OMR - Velachery Bypass Elevated (3100 m road) -> Staging at Velachery Bypass Elevated Junction -> 940 m inflatable boat insertion (SUBWAY/CAUSEWAY BLOCKED)",
+      "reasoning": "Ranked #1 with composite score 0.972 (pop_norm=1.00, severity=0.94, inaccessibility=1.00, facility_exposure=0.95). Blocked subways/underpasses/causeways were pruned from the OSM graph and elevated corridors (OMR/GST/Flyovers) prioritised.",
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "Z4-Mudichur-Tambaram",
+      "priority_rank": 2,
+      "score": 0.8915,
+      "evidence": [
+        "Sentinel-1 SAR flood extent covers 100.0% of Z4-Mudichur-Tambaram (~14,800 residents exposed).",
+        "UAV tracked 2 unique object(s): 1 person(s) (1 in_water, 0 stranded), 0 damaged building(s), 1 damaged road segment(s).",
+        "Critical facility exposure=0.90; exposed: Mudichur-Tambaram GCC Relief School (relief_centre).",
+        "OSM/Chennai routing: SUBWAY/CAUSEWAY BLOCKED \u2014 elevated staging + boat insertion."
+      ],
+      "recommended_action": "Dispatch TN SDRF/NDRF inflatable boats from elevated staging 'NDRF Forward Staging & 108 Hub (GST Road)' to evacuate in-water/stranded residents; deploy CMWSSB dewatering pumps and stage 108 ambulance.",
+      "resources": [
+        {
+          "type": "sdrf_ndrf_team",
+          "qty": 2,
+          "from": "NDRF 4th Bn Forward Staging & 108 Hub"
+        },
+        {
+          "type": "gcc_relief_team",
+          "qty": 2,
+          "from": "NDRF 4th Bn Forward Staging & 108 Hub"
+        },
+        {
+          "type": "cmwssb_pump_team",
+          "qty": 2,
+          "from": "NDRF 4th Bn Forward Staging & 108 Hub"
+        },
+        {
+          "type": "medical_unit",
+          "qty": 1,
+          "from": "NDRF 4th Bn Forward Staging & 108 Hub"
+        },
+        {
+          "type": "inflatable_boat",
+          "qty": 2,
+          "from": "NDRF 4th Bn Forward Staging & 108 Hub"
+        },
+        {
+          "type": "ambulance_108",
+          "qty": 1,
+          "from": "NDRF 4th Bn Forward Staging & 108 Hub"
+        }
+      ],
+      "access_route": "NDRF 4th Bn Forward Staging & 108 Hub -> Direct Staging (0 m road) -> Staging at NDRF Forward Staging & 108 Hub (GST Road) -> 3374 m inflatable boat insertion (SUBWAY/CAUSEWAY BLOCKED)",
+      "reasoning": "Ranked #2 with composite score 0.891 (pop_norm=0.80, severity=0.91, inaccessibility=1.00, facility_exposure=0.90). Blocked subways/underpasses/causeways were pruned from the OSM graph and elevated corridors (OMR/GST/Flyovers) prioritised.",
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "Z3-Pallikaranai",
+      "priority_rank": 3,
+      "score": 0.6779,
+      "evidence": [
+        "Sentinel-1 SAR flood extent covers 87.2% of Z3-Pallikaranai (~11,049 residents exposed).",
+        "UAV tracked 2 unique object(s): 0 person(s) (0 in_water, 0 stranded), 1 damaged building(s), 0 damaged road segment(s).",
+        "Critical facility exposure=0.78; exposed: Taramani-Pallikaranai 110kV Substation (substation).",
+        "OSM/Chennai routing: OPEN elevated/arterial corridor."
+      ],
+      "recommended_action": "Deploy TN SDRF + GCC relief convoy & CMWSSB pumping teams via elevated corridor to Pallikaranai Marsh & OMR Lowland.",
+      "resources": [
+        {
+          "type": "sdrf_ndrf_team",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "gcc_relief_team",
+          "qty": 2,
+          "from": "GCC Adyar Relief Hub & CMWSSB Yard"
+        },
+        {
+          "type": "cmwssb_pump_team",
+          "qty": 1,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "cmwssb_pump_team",
+          "qty": 1,
+          "from": "GCC Adyar Relief Hub & CMWSSB Yard"
+        },
+        {
+          "type": "medical_unit",
+          "qty": 1,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "inflatable_boat",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        },
+        {
+          "type": "ambulance_108",
+          "qty": 2,
+          "from": "TNSDMA / TN SDRF & Fire-Rescue OMR Base"
+        }
+      ],
+      "access_route": "TNSDMA / TN SDRF & Fire-Rescue OMR Base -> OMR IT Expressway Elevated (4200 m, OPEN elevated/arterial)",
+      "reasoning": "Ranked #3 with composite score 0.678 (pop_norm=0.60, severity=0.71, inaccessibility=0.65, facility_exposure=0.78). Blocked subways/underpasses/causeways were pruned from the OSM graph and elevated corridors (OMR/GST/Flyovers) prioritised.",
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "Z2-Adyar-Saidapet",
+      "priority_rank": 4,
+      "score": 0.5946,
+      "evidence": [
+        "Sentinel-1 SAR flood extent covers 50.0% of Z2-Adyar-Saidapet (~9,315 residents exposed).",
+        "UAV tracked 3 unique object(s): 1 person(s) (1 in_water, 0 stranded), 1 damaged building(s), 0 damaged road segment(s).",
+        "Critical facility exposure=0.68; exposed: Saidapet Govt Peripheral Hospital (hospital).",
+        "OSM/Chennai routing: OPEN elevated/arterial corridor."
+      ],
+      "recommended_action": "Deploy TN SDRF + GCC relief convoy & CMWSSB pumping teams via elevated corridor to Adyar Riverfront & Saidapet Causeway.",
+      "resources": [
+        {
+          "type": "sdrf_ndrf_team",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        },
+        {
+          "type": "gcc_relief_team",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        },
+        {
+          "type": "cmwssb_pump_team",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        },
+        {
+          "type": "medical_unit",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        },
+        {
+          "type": "inflatable_boat",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        },
+        {
+          "type": "ambulance_108",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        }
+      ],
+      "access_route": "GCC Koyambedu Relief Centre & CMWSSB Depot -> Koyambedu Inner Ring Flyover -> Inner Ring Road Elevated (Jawaharlal Nehru Salai) -> Anna Salai - Saidapet Elevated Flyover (11900 m, OPEN elevated/arterial)",
+      "reasoning": "Ranked #4 with composite score 0.595 (pop_norm=0.50, severity=0.59, inaccessibility=0.65, facility_exposure=0.68). Blocked subways/underpasses/causeways were pruned from the OSM graph and elevated corridors (OMR/GST/Flyovers) prioritised.",
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "Z5-Cooum-Koyambedu",
+      "priority_rank": 5,
+      "score": 0.136,
+      "evidence": [
+        "Sentinel-1 SAR flood extent covers 0.0% of Z5-Cooum-Koyambedu (~2,250 residents exposed).",
+        "UAV tracked 2 unique object(s): 0 person(s) (0 in_water, 0 stranded), 0 damaged building(s), 0 damaged road segment(s).",
+        "Critical facility exposure=0.26; exposed: Koyambedu CMWSSB Pumping Station (water_plant).",
+        "OSM/Chennai routing: OPEN elevated/arterial corridor."
+      ],
+      "recommended_action": "Operate Cooum River & Koyambedu Market Corridor as GCC elevated relief centre, dewatering standby, and 108 medical hub.",
+      "resources": [
+        {
+          "type": "gcc_relief_team",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        },
+        {
+          "type": "cmwssb_pump_team",
+          "qty": 1,
+          "from": "GCC Koyambedu Relief Centre & CMWSSB Depot"
+        }
+      ],
+      "access_route": "GCC Koyambedu Relief Centre & CMWSSB Depot -> Koyambedu Inner Ring Flyover (1700 m, OPEN elevated/arterial)",
+      "reasoning": "Ranked #5 with composite score 0.136 (pop_norm=0.12, severity=0.00, inaccessibility=0.23, facility_exposure=0.26). Blocked subways/underpasses/causeways were pruned from the OSM graph and elevated corridors (OMR/GST/Flyovers) prioritised.",
+      "data_origin": "synthetic"
+    }
+  ]
+}

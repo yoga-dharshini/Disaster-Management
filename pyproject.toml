@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chennai-agentic-disaster-response"
+version = "0.1.0"
+description = "Synthetic Chennai flood assessment and emergency response demonstrator"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.setuptools]
+packages = [
+  "disaster_response",
+  "disaster_response.agents",
+  "disaster_response.georeferencing",
+  "disaster_response.ingestion",
+  "disaster_response.perception",
+  "disaster_response.pipeline",
+  "disaster_response.presentation",
+  "disaster_response.schemas",
+  "disaster_response.server",
+  "disaster_response.server.static",
+  "disaster_response.spatial",
+  "disaster_response.presentation.vendor",
+  "disaster_response.presentation.vendor.leaflet",
+]
+
+[tool.setuptools.package-dir]
+disaster_response = "."
+"disaster_response.agents" = "agents"
+"disaster_response.georeferencing" = "georeferencing"
+"disaster_response.ingestion" = "ingestion"
+"disaster_response.perception" = "perception"
+"disaster_response.pipeline" = "pipeline"
+"disaster_response.presentation" = "presentation"
+"disaster_response.schemas" = "schemas"
+"disaster_response.server" = "server"
+"disaster_response.server.static" = "server/static"
+"disaster_response.spatial" = "spatial"
+"disaster_response.presentation.vendor" = "presentation/vendor"
+"disaster_response.presentation.vendor.leaflet" = "presentation/vendor/leaflet"
+
+[tool.setuptools.package-data]
+"disaster_response.server.static" = ["index.html"]
+"disaster_response.presentation.vendor.leaflet" = ["leaflet.js", "leaflet.css", "LICENSE"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = ["outputs", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

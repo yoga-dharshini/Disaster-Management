@@ -1,0 +1,16 @@
+.git
+.pytest_cache
+.ruff_cache
+.gitignore
+.venv
+venv
+build
+dist
+__pycache__
+**/__pycache__
+.env
+.env.*
+!.env.example
+*.py[cod]
+*.log
+outputs/frames

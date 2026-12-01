@@ -1,0 +1,777 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    }
+  },
+  "unique_objects_summary": {
+    "total_detection_records": 18,
+    "total_unique_objects": 12,
+    "unique_counts_by_class": {
+      "person": 3,
+      "building": 4,
+      "road_segment": 2,
+      "vehicle": 3
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2217047,
+          12.9784036
+        ]
+      },
+      "properties": {
+        "track_id": "P-001",
+        "mission_id": "M-01",
+        "class": "person",
+        "confidence": 0.7204,
+        "status": "in_water",
+        "damage_level": null,
+        "bbox_px": [
+          681.0,
+          124.0,
+          692.0,
+          139.0
+        ],
+        "lat": 12.9784036,
+        "lon": 80.2217047,
+        "pos_error_est_m": 1.99,
+        "gsd_cm": 9.38,
+        "small_object_flag": true,
+        "timestamp": "2026-12-01T03:30:00+00:00",
+        "timestamp_ist": "2026-12-01T09:00:00+05:30",
+        "frame_id": 0,
+        "video_time_s": 0.0,
+        "zone_id": "Z1-Velachery",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.1,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2217035,
+          12.9783887
+        ]
+      },
+      "properties": {
+        "track_id": "P-001",
+        "mission_id": "M-01",
+        "class": "person",
+        "confidence": 0.7204,
+        "status": "in_water",
+        "damage_level": null,
+        "bbox_px": [
+          611.0,
+          296.0,
+          622.0,
+          311.0
+        ],
+        "lat": 12.9783887,
+        "lon": 80.2217035,
+        "pos_error_est_m": 1.92,
+        "gsd_cm": 8.76,
+        "small_object_flag": true,
+        "timestamp": "2026-12-01T03:30:02+00:00",
+        "timestamp_ist": "2026-12-01T09:00:02+05:30",
+        "frame_id": 1,
+        "video_time_s": 0.5,
+        "zone_id": "Z1-Velachery",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.1,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2220079,
+          12.9782016
+        ]
+      },
+      "properties": {
+        "track_id": "B-001",
+        "mission_id": "M-01",
+        "class": "building",
+        "confidence": 0.8533,
+        "status": null,
+        "damage_level": "major",
+        "bbox_px": [
+          612.0,
+          33.0,
+          667.0,
+          78.0
+        ],
+        "lat": 12.9782016,
+        "lon": 80.2220079,
+        "pos_error_est_m": 2.02,
+        "gsd_cm": 9.61,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T03:30:04+00:00",
+        "timestamp_ist": "2026-12-01T09:00:04+05:30",
+        "frame_id": 2,
+        "video_time_s": 1.0,
+        "zone_id": "Z1-Velachery",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.1,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2217079,
+          12.978403
+        ]
+      },
+      "properties": {
+        "track_id": "P-001",
+        "mission_id": "M-01",
+        "class": "person",
+        "confidence": 0.7204,
+        "status": "in_water",
+        "damage_level": null,
+        "bbox_px": [
+          542.0,
+          488.0,
+          553.0,
+          503.0
+        ],
+        "lat": 12.978403,
+        "lon": 80.2217079,
+        "pos_error_est_m": 1.89,
+        "gsd_cm": 8.41,
+        "small_object_flag": true,
+        "timestamp": "2026-12-01T03:30:04+00:00",
+        "timestamp_ist": "2026-12-01T09:00:04+05:30",
+        "frame_id": 2,
+        "video_time_s": 1.0,
+        "zone_id": "Z1-Velachery",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.1,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2214056,
+          12.9780033
+        ]
+      },
+      "properties": {
+        "track_id": "R-001",
+        "mission_id": "M-01",
+        "class": "road_segment",
+        "confidence": 0.7662,
+        "status": null,
+        "damage_level": "major",
+        "bbox_px": [
+          1168.0,
+          631.0,
+          1233.0,
+          656.0
+        ],
+        "lat": 12.9780033,
+        "lon": 80.2214056,
+        "pos_error_est_m": 2.05,
+        "gsd_cm": 9.84,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T03:30:04+00:00",
+        "timestamp_ist": "2026-12-01T09:00:04+05:30",
+        "frame_id": 2,
+        "video_time_s": 1.0,
+        "zone_id": "Z1-Velachery",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.1,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2242522,
+          13.0166546
+        ]
+      },
+      "properties": {
+        "track_id": "V-001",
+        "mission_id": "M-02",
+        "class": "vehicle",
+        "confidence": 0.812,
+        "status": "submerged",
+        "damage_level": null,
+        "bbox_px": [
+          507.0,
+          559.0,
+          534.0,
+          578.0
+        ],
+        "lat": 13.0166546,
+        "lon": 80.2242522,
+        "pos_error_est_m": 1.09,
+        "gsd_cm": 8.45,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T03:40:00+00:00",
+        "timestamp_ist": "2026-12-01T09:10:00+05:30",
+        "frame_id": 3,
+        "video_time_s": 1.5,
+        "zone_id": "Z2-Adyar-Saidapet",
+        "nav_source": "NavIC+GPS",
+        "navic_sats_used": 4,
+        "navic_fallback_triggered": false,
+        "hdop": 0.9,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2241036,
+          13.0160949
+        ]
+      },
+      "properties": {
+        "track_id": "B-002",
+        "mission_id": "M-02",
+        "class": "building",
+        "confidence": 0.8538,
+        "status": null,
+        "damage_level": "minor",
+        "bbox_px": [
+          1186.0,
+          587.0,
+          1241.0,
+          632.0
+        ],
+        "lat": 13.0160949,
+        "lon": 80.2241036,
+        "pos_error_est_m": 1.36,
+        "gsd_cm": 9.82,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T03:40:02+00:00",
+        "timestamp_ist": "2026-12-01T09:10:02+05:30",
+        "frame_id": 4,
+        "video_time_s": 2.0,
+        "zone_id": "Z2-Adyar-Saidapet",
+        "nav_source": "NavIC+GPS",
+        "navic_sats_used": 4,
+        "navic_fallback_triggered": false,
+        "hdop": 0.9,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2248584,
+          13.0163489
+        ]
+      },
+      "properties": {
+        "track_id": "P-002",
+        "mission_id": "M-02",
+        "class": "person",
+        "confidence": 0.7204,
+        "status": "in_water",
+        "damage_level": null,
+        "bbox_px": [
+          432.0,
+          108.0,
+          443.0,
+          123.0
+        ],
+        "lat": 13.0163489,
+        "lon": 80.2248584,
+        "pos_error_est_m": 1.27,
+        "gsd_cm": 9.53,
+        "small_object_flag": true,
+        "timestamp": "2026-12-01T03:40:04+00:00",
+        "timestamp_ist": "2026-12-01T09:10:04+05:30",
+        "frame_id": 5,
+        "video_time_s": 2.5,
+        "zone_id": "Z2-Adyar-Saidapet",
+        "nav_source": "NavIC+GPS",
+        "navic_sats_used": 4,
+        "navic_fallback_triggered": false,
+        "hdop": 0.9,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2127504,
+          12.9422018
+        ]
+      },
+      "properties": {
+        "track_id": "V-002",
+        "mission_id": "M-03",
+        "class": "vehicle",
+        "confidence": 0.816,
+        "status": "submerged",
+        "damage_level": null,
+        "bbox_px": [
+          514.0,
+          622.0,
+          541.0,
+          641.0
+        ],
+        "lat": 12.9422018,
+        "lon": 80.2127504,
+        "pos_error_est_m": 2.04,
+        "gsd_cm": 8.48,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T03:50:00+00:00",
+        "timestamp_ist": "2026-12-01T09:20:00+05:30",
+        "frame_id": 6,
+        "video_time_s": 3.0,
+        "zone_id": "Z3-Pallikaranai",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.2,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2132844,
+          12.9417856
+        ]
+      },
+      "properties": {
+        "track_id": "B-003",
+        "mission_id": "M-03",
+        "class": "building",
+        "confidence": 0.8542,
+        "status": null,
+        "damage_level": "minor",
+        "bbox_px": [
+          617.0,
+          140.0,
+          672.0,
+          185.0
+        ],
+        "lat": 12.9417856,
+        "lon": 80.2132844,
+        "pos_error_est_m": 2.09,
+        "gsd_cm": 8.86,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T03:50:04+00:00",
+        "timestamp_ist": "2026-12-01T09:20:04+05:30",
+        "frame_id": 8,
+        "video_time_s": 4.0,
+        "zone_id": "Z3-Pallikaranai",
+        "nav_source": "NavIC",
+        "navic_sats_used": 5,
+        "navic_fallback_triggered": false,
+        "hdop": 1.2,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0878822,
+          12.9182438
+        ]
+      },
+      "properties": {
+        "track_id": "R-002",
+        "mission_id": "M-04",
+        "class": "road_segment",
+        "confidence": 0.7661,
+        "status": null,
+        "damage_level": "major",
+        "bbox_px": [
+          506.0,
+          608.0,
+          571.0,
+          633.0
+        ],
+        "lat": 12.9182438,
+        "lon": 80.0878822,
+        "pos_error_est_m": 2.08,
+        "gsd_cm": 8.31,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T04:00:00+00:00",
+        "timestamp_ist": "2026-12-01T09:30:00+05:30",
+        "frame_id": 9,
+        "video_time_s": 4.5,
+        "zone_id": "Z4-Mudichur-Tambaram",
+        "nav_source": "multi-GNSS",
+        "navic_sats_used": 2,
+        "navic_fallback_triggered": true,
+        "hdop": 1.4,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0882993,
+          12.9177594
+        ]
+      },
+      "properties": {
+        "track_id": "P-003",
+        "mission_id": "M-04",
+        "class": "person",
+        "confidence": 0.735,
+        "status": "in_water",
+        "damage_level": null,
+        "bbox_px": [
+          868.0,
+          102.0,
+          874.0,
+          111.0
+        ],
+        "lat": 12.9177594,
+        "lon": 80.0882993,
+        "pos_error_est_m": 2.18,
+        "gsd_cm": 9.45,
+        "small_object_flag": true,
+        "timestamp": "2026-12-01T04:00:02+00:00",
+        "timestamp_ist": "2026-12-01T09:30:02+05:30",
+        "frame_id": 10,
+        "video_time_s": 5.0,
+        "zone_id": "Z4-Mudichur-Tambaram",
+        "nav_source": "multi-GNSS",
+        "navic_sats_used": 2,
+        "navic_fallback_triggered": true,
+        "hdop": 1.4,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.088288,
+          12.9177685
+        ]
+      },
+      "properties": {
+        "track_id": "P-003",
+        "mission_id": "M-04",
+        "class": "person",
+        "confidence": 0.735,
+        "status": "in_water",
+        "damage_level": null,
+        "bbox_px": [
+          811.0,
+          271.0,
+          817.0,
+          280.0
+        ],
+        "lat": 12.9177685,
+        "lon": 80.088288,
+        "pos_error_est_m": 2.11,
+        "gsd_cm": 8.68,
+        "small_object_flag": true,
+        "timestamp": "2026-12-01T04:00:04+00:00",
+        "timestamp_ist": "2026-12-01T09:30:04+05:30",
+        "frame_id": 11,
+        "video_time_s": 5.5,
+        "zone_id": "Z4-Mudichur-Tambaram",
+        "nav_source": "multi-GNSS",
+        "navic_sats_used": 2,
+        "navic_fallback_triggered": true,
+        "hdop": 1.4,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1948576,
+          13.0728439
+        ]
+      },
+      "properties": {
+        "track_id": "B-004",
+        "mission_id": "M-05",
+        "class": "building",
+        "confidence": 0.8531,
+        "status": null,
+        "damage_level": "none",
+        "bbox_px": [
+          996.0,
+          333.0,
+          1051.0,
+          378.0
+        ],
+        "lat": 13.0728439,
+        "lon": 80.1948576,
+        "pos_error_est_m": 3.13,
+        "gsd_cm": 9.28,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T04:10:00+00:00",
+        "timestamp_ist": "2026-12-01T09:40:00+05:30",
+        "frame_id": 12,
+        "video_time_s": 6.0,
+        "zone_id": "Z5-Cooum-Koyambedu",
+        "nav_source": "GPS",
+        "navic_sats_used": 0,
+        "navic_fallback_triggered": true,
+        "hdop": 1.5,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1952121,
+          13.07315
+        ]
+      },
+      "properties": {
+        "track_id": "V-003",
+        "mission_id": "M-05",
+        "class": "vehicle",
+        "confidence": 0.8092,
+        "status": "clear",
+        "damage_level": null,
+        "bbox_px": [
+          473.0,
+          126.0,
+          500.0,
+          145.0
+        ],
+        "lat": 13.07315,
+        "lon": 80.1952121,
+        "pos_error_est_m": 3.13,
+        "gsd_cm": 9.25,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T04:10:00+00:00",
+        "timestamp_ist": "2026-12-01T09:40:00+05:30",
+        "frame_id": 12,
+        "video_time_s": 6.0,
+        "zone_id": "Z5-Cooum-Koyambedu",
+        "nav_source": "GPS",
+        "navic_sats_used": 0,
+        "navic_fallback_triggered": true,
+        "hdop": 1.5,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1948802,
+          13.0728402
+        ]
+      },
+      "properties": {
+        "track_id": "B-004",
+        "mission_id": "M-05",
+        "class": "building",
+        "confidence": 0.8517,
+        "status": null,
+        "damage_level": "none",
+        "bbox_px": [
+          954.0,
+          523.0,
+          1009.0,
+          568.0
+        ],
+        "lat": 13.0728402,
+        "lon": 80.1948802,
+        "pos_error_est_m": 3.11,
+        "gsd_cm": 8.92,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T04:10:02+00:00",
+        "timestamp_ist": "2026-12-01T09:40:02+05:30",
+        "frame_id": 13,
+        "video_time_s": 6.5,
+        "zone_id": "Z5-Cooum-Koyambedu",
+        "nav_source": "GPS",
+        "navic_sats_used": 0,
+        "navic_fallback_triggered": true,
+        "hdop": 1.5,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1952329,
+          13.0731383
+        ]
+      },
+      "properties": {
+        "track_id": "V-003",
+        "mission_id": "M-05",
+        "class": "vehicle",
+        "confidence": 0.8092,
+        "status": "clear",
+        "damage_level": null,
+        "bbox_px": [
+          409.0,
+          316.0,
+          436.0,
+          335.0
+        ],
+        "lat": 13.0731383,
+        "lon": 80.1952329,
+        "pos_error_est_m": 3.1,
+        "gsd_cm": 8.72,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T04:10:02+00:00",
+        "timestamp_ist": "2026-12-01T09:40:02+05:30",
+        "frame_id": 13,
+        "video_time_s": 6.5,
+        "zone_id": "Z5-Cooum-Koyambedu",
+        "nav_source": "GPS",
+        "navic_sats_used": 0,
+        "navic_fallback_triggered": true,
+        "hdop": 1.5,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1951978,
+          13.073161
+        ]
+      },
+      "properties": {
+        "track_id": "V-003",
+        "mission_id": "M-05",
+        "class": "vehicle",
+        "confidence": 0.8092,
+        "status": "clear",
+        "damage_level": null,
+        "bbox_px": [
+          352.0,
+          519.0,
+          379.0,
+          538.0
+        ],
+        "lat": 13.073161,
+        "lon": 80.1951978,
+        "pos_error_est_m": 3.1,
+        "gsd_cm": 8.68,
+        "small_object_flag": false,
+        "timestamp": "2026-12-01T04:10:04+00:00",
+        "timestamp_ist": "2026-12-01T09:40:04+05:30",
+        "frame_id": 14,
+        "video_time_s": 7.0,
+        "zone_id": "Z5-Cooum-Koyambedu",
+        "nav_source": "GPS",
+        "navic_sats_used": 0,
+        "navic_fallback_triggered": true,
+        "hdop": 1.5,
+        "source": "uav",
+        "data_origin": "synthetic"
+      }
+    }
+  ]
+}

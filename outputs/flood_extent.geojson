@@ -1,0 +1,688 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    },
+    "flood_area_km2": 2.4191,
+    "low_confidence_area_km2": 0.0938,
+    "cloud_cover_fraction": 0.1217,
+    "urban_sar_limits_note": "Urban C-band SAR suffers from building wall double-bounce (bright backscatter hiding floodwater in dense wards) and flyover/high-rise radar shadow (dark false positives); marked low-confidence areas for UAV cross-verification.",
+    "eval_iou_vs_truth": 0.9281
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.222765,
+              13.020196
+            ],
+            [
+              80.22338,
+              13.020838
+            ],
+            [
+              80.224609,
+              13.020838
+            ],
+            [
+              80.225838,
+              13.020838
+            ],
+            [
+              80.226453,
+              13.020196
+            ],
+            [
+              80.227067,
+              13.019553
+            ],
+            [
+              80.227682,
+              13.018911
+            ],
+            [
+              80.227682,
+              13.017626
+            ],
+            [
+              80.227682,
+              13.016341
+            ],
+            [
+              80.227067,
+              13.015698
+            ],
+            [
+              80.225838,
+              13.015698
+            ],
+            [
+              80.224609,
+              13.015698
+            ],
+            [
+              80.22338,
+              13.015698
+            ],
+            [
+              80.222765,
+              13.016341
+            ],
+            [
+              80.222151,
+              13.016983
+            ],
+            [
+              80.221536,
+              13.017626
+            ],
+            [
+              80.221536,
+              13.018911
+            ],
+            [
+              80.222151,
+              13.019553
+            ],
+            [
+              80.222765,
+              13.020196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "FLOOD-001",
+        "layer": "flood_extent",
+        "confidence": "high_sar_primary",
+        "source": "satellite",
+        "data_origin": "synthetic",
+        "sensor_fusion": "Sentinel-1 SAR VV + Sentinel-2 NDWI (cloud-masked)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.219078,
+              12.981648
+            ],
+            [
+              80.219693,
+              12.982291
+            ],
+            [
+              80.220922,
+              12.982291
+            ],
+            [
+              80.222151,
+              12.982291
+            ],
+            [
+              80.22338,
+              12.982291
+            ],
+            [
+              80.224609,
+              12.982291
+            ],
+            [
+              80.225223,
+              12.981648
+            ],
+            [
+              80.225223,
+              12.980363
+            ],
+            [
+              80.225223,
+              12.979078
+            ],
+            [
+              80.225223,
+              12.977793
+            ],
+            [
+              80.225223,
+              12.976508
+            ],
+            [
+              80.225223,
+              12.975223
+            ],
+            [
+              80.224609,
+              12.974581
+            ],
+            [
+              80.22338,
+              12.974581
+            ],
+            [
+              80.222151,
+              12.974581
+            ],
+            [
+              80.220922,
+              12.974581
+            ],
+            [
+              80.219693,
+              12.974581
+            ],
+            [
+              80.218464,
+              12.974581
+            ],
+            [
+              80.217849,
+              12.975223
+            ],
+            [
+              80.217849,
+              12.976508
+            ],
+            [
+              80.217849,
+              12.977793
+            ],
+            [
+              80.217235,
+              12.978436
+            ],
+            [
+              80.21662,
+              12.979078
+            ],
+            [
+              80.21662,
+              12.980363
+            ],
+            [
+              80.217235,
+              12.981006
+            ],
+            [
+              80.218464,
+              12.981006
+            ],
+            [
+              80.219078,
+              12.981648
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "FLOOD-002",
+        "layer": "flood_extent",
+        "confidence": "high_sar_primary",
+        "source": "satellite",
+        "data_origin": "synthetic",
+        "sensor_fusion": "Sentinel-1 SAR VV + Sentinel-2 NDWI (cloud-masked)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.210475,
+              12.94567
+            ],
+            [
+              80.211089,
+              12.946313
+            ],
+            [
+              80.212318,
+              12.946313
+            ],
+            [
+              80.213547,
+              12.946313
+            ],
+            [
+              80.214777,
+              12.946313
+            ],
+            [
+              80.215391,
+              12.94567
+            ],
+            [
+              80.215391,
+              12.944385
+            ],
+            [
+              80.216006,
+              12.943743
+            ],
+            [
+              80.21662,
+              12.943101
+            ],
+            [
+              80.21662,
+              12.941816
+            ],
+            [
+              80.21662,
+              12.940531
+            ],
+            [
+              80.21662,
+              12.939246
+            ],
+            [
+              80.216006,
+              12.938603
+            ],
+            [
+              80.214777,
+              12.938603
+            ],
+            [
+              80.214162,
+              12.937961
+            ],
+            [
+              80.213547,
+              12.937318
+            ],
+            [
+              80.212318,
+              12.937318
+            ],
+            [
+              80.211704,
+              12.937961
+            ],
+            [
+              80.211089,
+              12.938603
+            ],
+            [
+              80.20986,
+              12.938603
+            ],
+            [
+              80.209246,
+              12.939246
+            ],
+            [
+              80.209246,
+              12.940531
+            ],
+            [
+              80.209246,
+              12.941816
+            ],
+            [
+              80.209246,
+              12.943101
+            ],
+            [
+              80.20986,
+              12.943743
+            ],
+            [
+              80.210475,
+              12.944385
+            ],
+            [
+              80.210475,
+              12.94567
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "FLOOD-003",
+        "layer": "flood_extent",
+        "confidence": "high_sar_primary",
+        "source": "satellite",
+        "data_origin": "synthetic",
+        "sensor_fusion": "Sentinel-1 SAR VV + Sentinel-2 NDWI (cloud-masked)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.086341,
+              12.922542
+            ],
+            [
+              80.086955,
+              12.923184
+            ],
+            [
+              80.088184,
+              12.923184
+            ],
+            [
+              80.088799,
+              12.922542
+            ],
+            [
+              80.089413,
+              12.921899
+            ],
+            [
+              80.090642,
+              12.921899
+            ],
+            [
+              80.091257,
+              12.921257
+            ],
+            [
+              80.091872,
+              12.920615
+            ],
+            [
+              80.092486,
+              12.919972
+            ],
+            [
+              80.092486,
+              12.918687
+            ],
+            [
+              80.092486,
+              12.917402
+            ],
+            [
+              80.092486,
+              12.916117
+            ],
+            [
+              80.091872,
+              12.915475
+            ],
+            [
+              80.091257,
+              12.914832
+            ],
+            [
+              80.090642,
+              12.91419
+            ],
+            [
+              80.089413,
+              12.91419
+            ],
+            [
+              80.088184,
+              12.91419
+            ],
+            [
+              80.086955,
+              12.91419
+            ],
+            [
+              80.085726,
+              12.91419
+            ],
+            [
+              80.085112,
+              12.914832
+            ],
+            [
+              80.084497,
+              12.915475
+            ],
+            [
+              80.083883,
+              12.916117
+            ],
+            [
+              80.083883,
+              12.917402
+            ],
+            [
+              80.083883,
+              12.918687
+            ],
+            [
+              80.083883,
+              12.919972
+            ],
+            [
+              80.083883,
+              12.921257
+            ],
+            [
+              80.084497,
+              12.921899
+            ],
+            [
+              80.085726,
+              12.921899
+            ],
+            [
+              80.086341,
+              12.922542
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "FLOOD-004",
+        "layer": "flood_extent",
+        "confidence": "high_sar_primary",
+        "source": "satellite",
+        "data_origin": "synthetic",
+        "sensor_fusion": "Sentinel-1 SAR VV + Sentinel-2 NDWI (cloud-masked)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.269469,
+              13.067737
+            ],
+            [
+              80.270084,
+              13.06838
+            ],
+            [
+              80.270698,
+              13.067737
+            ],
+            [
+              80.270084,
+              13.067095
+            ],
+            [
+              80.269469,
+              13.067737
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "SAR-LOWCONF-001",
+        "layer": "urban_sar_low_confidence",
+        "confidence": "low_urban_sar_double_bounce_or_shadow",
+        "source": "satellite",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.223994,
+              13.017626
+            ],
+            [
+              80.224609,
+              13.018268
+            ],
+            [
+              80.225223,
+              13.017626
+            ],
+            [
+              80.224609,
+              13.016983
+            ],
+            [
+              80.223994,
+              13.017626
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "SAR-LOWCONF-002",
+        "layer": "urban_sar_low_confidence",
+        "confidence": "low_urban_sar_double_bounce_or_shadow",
+        "source": "satellite",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.231369,
+              13.012486
+            ],
+            [
+              80.231983,
+              13.013128
+            ],
+            [
+              80.232598,
+              13.012486
+            ],
+            [
+              80.231983,
+              13.011844
+            ],
+            [
+              80.231369,
+              13.012486
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "SAR-LOWCONF-003",
+        "layer": "urban_sar_low_confidence",
+        "confidence": "low_urban_sar_double_bounce_or_shadow",
+        "source": "satellite",
+        "data_origin": "synthetic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.220307,
+              12.979078
+            ],
+            [
+              80.220922,
+              12.979721
+            ],
+            [
+              80.222151,
+              12.979721
+            ],
+            [
+              80.222765,
+              12.979078
+            ],
+            [
+              80.222151,
+              12.978436
+            ],
+            [
+              80.220922,
+              12.978436
+            ],
+            [
+              80.220307,
+              12.979078
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "polygon_id": "SAR-LOWCONF-004",
+        "layer": "urban_sar_low_confidence",
+        "confidence": "low_urban_sar_double_bounce_or_shadow",
+        "source": "satellite",
+        "data_origin": "synthetic"
+      }
+    }
+  ]
+}

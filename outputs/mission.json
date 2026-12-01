@@ -1,0 +1,699 @@
+{
+  "schema_version": "1.0.0",
+  "seed": 2026,
+  "metadata": {
+    "schema_version": "1.2.0",
+    "crs": "EPSG:4326",
+    "metric_crs": "EPSG:32644",
+    "scenario": "Chennai Northeast Monsoon Flood Demo (2026-12-01)",
+    "scenario_date": "2026-12-01",
+    "ne_monsoon_window_oct_dec": true,
+    "data_origin": "synthetic",
+    "data_source": "synthetic_chennai_disaster_response_demo",
+    "alignment": "Demonstration workflow inspired by DMSP, Sentinel-1 SAR, NavIC/Multi-GNSS, and Chennai response",
+    "zone_reference_source": "OSM Nominatim place/zone references; AOI polygons are synthetic rectangles",
+    "osm_attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "georef_method": "brown_conrady_undistort_ned_ray_utm44n_wgs84",
+    "dgca_airspace_note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside.",
+    "assumptions": [
+      "Flat local coastal terrain at 8.0 m MSL (no DEM relief)",
+      "Known calibrated pinhole + Brown-Conrady camera intrinsics",
+      "Simulated NavIC/GNSS noise model scaled by HDOP; simulation only, not real NavIC field data",
+      "Synthetic rectangular areas of interest anchored to OSM Nominatim place/zone references; not official GCC or Survey of India boundaries",
+      "Synthetic placeholder facilities, depots, road graph, satellite arrays, and UAV footage; no operational assets or real imagery are represented",
+      "Airport restriction is a simplified 5 km demo geofence, not a DGCA Digital Sky authorization or complete airspace determination",
+      "Deterministic RNG seed=2026"
+    ],
+    "origin": {
+      "lat": 12.985,
+      "lon": 80.2
+    },
+    "mission_ids": [
+      "M-01",
+      "M-02",
+      "M-03",
+      "M-04",
+      "M-05"
+    ],
+    "seed": 2026,
+    "model": {
+      "uav_detector_name": "EdgeMorphCC-Detector",
+      "uav_detector_version": "1.1.0",
+      "uav_model_size_kb": 12.47,
+      "satellite_model": "SAR-NDWI-Fusion-v1"
+    }
+  },
+  "bounds": {
+    "lat_min": 12.875,
+    "lat_max": 13.105,
+    "lon_min": 80.055,
+    "lon_max": 80.275
+  },
+  "telemetry": {
+    "0": {
+      "frame_id": 0,
+      "mission_id": "M-01",
+      "timestamp": "2026-12-01T03:30:00Z",
+      "lat": 12.9785548197541,
+      "lon": 80.22139915926716,
+      "altitude_m": 83.80482000007619,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 109.6242325526228,
+      "pitch_deg": -77.88195478391715,
+      "roll_deg": 1.0566556625745127,
+      "nav_source": "NavIC",
+      "navic_sats_used": 5,
+      "navic_fallback_triggered": false,
+      "hdop": 1.1,
+      "pdop": 1.59,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GI"
+    },
+    "1": {
+      "frame_id": 1,
+      "mission_id": "M-01",
+      "timestamp": "2026-12-01T03:30:02Z",
+      "lat": 12.978439561420055,
+      "lon": 80.22151912128604,
+      "altitude_m": 84.00826007393582,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 111.46368953229609,
+      "pitch_deg": -77.88909821605841,
+      "roll_deg": -0.37983210398441647,
+      "nav_source": "NavIC",
+      "navic_sats_used": 5,
+      "navic_fallback_triggered": false,
+      "hdop": 1.1,
+      "pdop": 1.59,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GI"
+    },
+    "2": {
+      "frame_id": 2,
+      "mission_id": "M-01",
+      "timestamp": "2026-12-01T03:30:04Z",
+      "lat": 12.978353125917584,
+      "lon": 80.22164631534498,
+      "altitude_m": 83.20804492856449,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 113.05969026146785,
+      "pitch_deg": -77.94287858670158,
+      "roll_deg": 0.20981773109984572,
+      "nav_source": "NavIC",
+      "navic_sats_used": 5,
+      "navic_fallback_triggered": false,
+      "hdop": 1.1,
+      "pdop": 1.59,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GI"
+    },
+    "3": {
+      "frame_id": 3,
+      "mission_id": "M-02",
+      "timestamp": "2026-12-01T03:40:00Z",
+      "lat": 13.016552179334369,
+      "lon": 80.22425399221378,
+      "altitude_m": 83.21846655916283,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 115.69860756705108,
+      "pitch_deg": -80.35383112232277,
+      "roll_deg": 1.1416462033371448,
+      "nav_source": "NavIC+GPS",
+      "navic_sats_used": 4,
+      "navic_fallback_triggered": false,
+      "hdop": 0.9,
+      "pdop": 1.26,
+      "fix_quality": 2,
+      "raw_sentence_format": "UBX-NAV-PVT"
+    },
+    "4": {
+      "frame_id": 4,
+      "mission_id": "M-02",
+      "timestamp": "2026-12-01T03:40:02Z",
+      "lat": 13.016438816617839,
+      "lon": 80.22437418940544,
+      "altitude_m": 82.14461634179153,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 117.17055112557138,
+      "pitch_deg": -80.06085120656742,
+      "roll_deg": -0.9571153978308222,
+      "nav_source": "NavIC+GPS",
+      "navic_sats_used": 4,
+      "navic_fallback_triggered": false,
+      "hdop": 0.9,
+      "pdop": 1.26,
+      "fix_quality": 2,
+      "raw_sentence_format": "UBX-NAV-PVT"
+    },
+    "5": {
+      "frame_id": 5,
+      "mission_id": "M-02",
+      "timestamp": "2026-12-01T03:40:04Z",
+      "lat": 13.016345981425424,
+      "lon": 80.22449555237783,
+      "altitude_m": 84.21508542963669,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 118.03950171248357,
+      "pitch_deg": -80.19921690443998,
+      "roll_deg": -1.1735039865544326,
+      "nav_source": "NavIC+GPS",
+      "navic_sats_used": 4,
+      "navic_fallback_triggered": false,
+      "hdop": 0.9,
+      "pdop": 1.26,
+      "fix_quality": 2,
+      "raw_sentence_format": "UBX-NAV-PVT"
+    },
+    "6": {
+      "frame_id": 6,
+      "mission_id": "M-03",
+      "timestamp": "2026-12-01T03:50:00Z",
+      "lat": 12.942101552409069,
+      "lon": 80.2128000722322,
+      "altitude_m": 83.31529028073028,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 108.17833928659235,
+      "pitch_deg": -78.99655619530023,
+      "roll_deg": -0.5910236211634847,
+      "nav_source": "NavIC",
+      "navic_sats_used": 5,
+      "navic_fallback_triggered": false,
+      "hdop": 1.2,
+      "pdop": 1.74,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GI"
+    },
+    "7": {
+      "frame_id": 7,
+      "mission_id": "M-03",
+      "timestamp": "2026-12-01T03:50:02Z",
+      "lat": 12.942014063298748,
+      "lon": 80.21291896404651,
+      "altitude_m": 83.18200841038589,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 109.43009848259875,
+      "pitch_deg": -79.15093138968237,
+      "roll_deg": -0.0012762981743612567,
+      "nav_source": "NavIC",
+      "navic_sats_used": 5,
+      "navic_fallback_triggered": false,
+      "hdop": 1.2,
+      "pdop": 1.74,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GI"
+    },
+    "8": {
+      "frame_id": 8,
+      "mission_id": "M-03",
+      "timestamp": "2026-12-01T03:50:04Z",
+      "lat": 12.941883503050152,
+      "lon": 80.21303114408974,
+      "altitude_m": 82.07669530341273,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 110.93807981130237,
+      "pitch_deg": -79.29644797619697,
+      "roll_deg": -0.3596352191983297,
+      "nav_source": "NavIC",
+      "navic_sats_used": 5,
+      "navic_fallback_triggered": false,
+      "hdop": 1.2,
+      "pdop": 1.74,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GI"
+    },
+    "9": {
+      "frame_id": 9,
+      "mission_id": "M-04",
+      "timestamp": "2026-12-01T04:00:00Z",
+      "lat": 12.918144012786891,
+      "lon": 80.08793628656602,
+      "altitude_m": 81.72968165411338,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 111.78937854381694,
+      "pitch_deg": -80.41848917130031,
+      "roll_deg": 0.021673139334675462,
+      "nav_source": "multi-GNSS",
+      "navic_sats_used": 2,
+      "navic_fallback_triggered": true,
+      "hdop": 1.4,
+      "pdop": 2.03,
+      "fix_quality": 1,
+      "raw_sentence_format": "MAVLINK-GPS_RAW_INT"
+    },
+    "10": {
+      "frame_id": 10,
+      "mission_id": "M-04",
+      "timestamp": "2026-12-01T04:00:02Z",
+      "lat": 12.918055797160125,
+      "lon": 80.08807547957946,
+      "altitude_m": 82.58900053301267,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 113.44740319866362,
+      "pitch_deg": -80.36511230795138,
+      "roll_deg": -0.43812811503457505,
+      "nav_source": "multi-GNSS",
+      "navic_sats_used": 2,
+      "navic_fallback_triggered": true,
+      "hdop": 1.4,
+      "pdop": 2.03,
+      "fix_quality": 1,
+      "raw_sentence_format": "MAVLINK-GPS_RAW_INT"
+    },
+    "11": {
+      "frame_id": 11,
+      "mission_id": "M-04",
+      "timestamp": "2026-12-01T04:00:04Z",
+      "lat": 12.917964947354198,
+      "lon": 80.08817572416326,
+      "altitude_m": 82.00250771847273,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 114.34703823188123,
+      "pitch_deg": -79.9794662651911,
+      "roll_deg": -0.25983486439614734,
+      "nav_source": "multi-GNSS",
+      "navic_sats_used": 2,
+      "navic_fallback_triggered": true,
+      "hdop": 1.4,
+      "pdop": 2.03,
+      "fix_quality": 1,
+      "raw_sentence_format": "MAVLINK-GPS_RAW_INT"
+    },
+    "12": {
+      "frame_id": 12,
+      "mission_id": "M-05",
+      "timestamp": "2026-12-01T04:10:00Z",
+      "lat": 13.073149908816838,
+      "lon": 80.19490411350219,
+      "altitude_m": 84.22832228372813,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 113.60993947394435,
+      "pitch_deg": -81.77735429413812,
+      "roll_deg": 0.8935356187479528,
+      "nav_source": "GPS",
+      "navic_sats_used": 0,
+      "navic_fallback_triggered": true,
+      "hdop": 1.5,
+      "pdop": 2.17,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GP"
+    },
+    "13": {
+      "frame_id": 13,
+      "mission_id": "M-05",
+      "timestamp": "2026-12-01T04:10:02Z",
+      "lat": 13.073041084282329,
+      "lon": 80.19504547519885,
+      "altitude_m": 83.02682698529948,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 115.43435867272828,
+      "pitch_deg": -81.50005005806268,
+      "roll_deg": 1.1371729173374368,
+      "nav_source": "GPS",
+      "navic_sats_used": 0,
+      "navic_fallback_triggered": true,
+      "hdop": 1.5,
+      "pdop": 2.17,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GP"
+    },
+    "14": {
+      "frame_id": 14,
+      "mission_id": "M-05",
+      "timestamp": "2026-12-01T04:10:04Z",
+      "lat": 13.072961621039594,
+      "lon": 80.19513551330242,
+      "altitude_m": 82.65385289597174,
+      "ground_elevation_m": 8.0,
+      "yaw_deg": 117.01577793271764,
+      "pitch_deg": -82.03085684349331,
+      "roll_deg": 0.7369284576211557,
+      "nav_source": "GPS",
+      "navic_sats_used": 0,
+      "navic_fallback_triggered": true,
+      "hdop": 1.5,
+      "pdop": 2.17,
+      "fix_quality": 1,
+      "raw_sentence_format": "NMEA-GP"
+    }
+  },
+  "intrinsics": {
+    "image_width": 1280,
+    "image_height": 720,
+    "fx": 900.0,
+    "fy": 900.0,
+    "cx": 640.0,
+    "cy": 360.0,
+    "k1": -0.06,
+    "k2": 0.015,
+    "p1": 0.0008,
+    "p2": -0.0005,
+    "k3": 0.0
+  },
+  "frame_count": 15,
+  "fps": 2.0,
+  "video": {
+    "id": "annotated_uav",
+    "file": "annotated_uav.mp4",
+    "media_type": "video/mp4"
+  },
+  "flight_plausibility": {
+    "max_allowed_speed_mps": 20.0,
+    "num_missions": 5,
+    "max_intra_mission_speed_mps": 9.75,
+    "all_missions_plausible": true,
+    "missions": {
+      "M-01": {
+        "frame_ids": [
+          0,
+          1,
+          2
+        ],
+        "max_speed_mps": 9.11
+      },
+      "M-02": {
+        "frame_ids": [
+          3,
+          4,
+          5
+        ],
+        "max_speed_mps": 9.05
+      },
+      "M-03": {
+        "frame_ids": [
+          6,
+          7,
+          8
+        ],
+        "max_speed_mps": 9.44
+      },
+      "M-04": {
+        "frame_ids": [
+          9,
+          10,
+          11
+        ],
+        "max_speed_mps": 8.99
+      },
+      "M-05": {
+        "frame_ids": [
+          12,
+          13,
+          14
+        ],
+        "max_speed_mps": 9.75
+      }
+    },
+    "split_events": [
+      {
+        "from_frame": 8,
+        "to_frame": 9,
+        "distance_m": 13826.4,
+        "dt_s": 596.0,
+        "implied_speed_mps": 23.2,
+        "action": "Split into separate sortie M4 (exceeded 20.0 m/s)"
+      },
+      {
+        "from_frame": 11,
+        "to_frame": 12,
+        "distance_m": 20707.7,
+        "dt_s": 596.0,
+        "implied_speed_mps": 34.7,
+        "action": "Split into separate sortie M5 (exceeded 20.0 m/s)"
+      }
+    ]
+  },
+  "road_edges": [
+    {
+      "u": "DEPOT_GCC_ADYAR",
+      "v": "N_VELACHERY_BYPASS",
+      "u_lat": 13.0065,
+      "u_lon": 80.256,
+      "v_lat": 12.9835,
+      "v_lon": 80.2285,
+      "road_name": "Sardar Patel - Taramani Link (Elevated)",
+      "road_structure": "arterial_elevated",
+      "length_m": 3900.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "DEPOT_GCC_ADYAR",
+      "v": "N_Z2",
+      "u_lat": 13.0065,
+      "u_lon": 80.256,
+      "v_lat": 13.0165,
+      "v_lon": 80.2245,
+      "road_name": "Adyar-Saidapet Causeway",
+      "road_structure": "causeway",
+      "length_m": 3600.0,
+      "accessible": false,
+      "blocked_reason": "causeway_flooded_blocked"
+    },
+    {
+      "u": "DEPOT_SDRF_OMR",
+      "v": "N_Z3",
+      "u_lat": 12.962,
+      "u_lon": 80.246,
+      "v_lat": 12.942,
+      "v_lon": 80.213,
+      "road_name": "OMR IT Expressway Elevated",
+      "road_structure": "arterial_elevated",
+      "length_m": 4200.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "DEPOT_SDRF_OMR",
+      "v": "N_VELACHERY_BYPASS",
+      "u_lat": 12.962,
+      "u_lon": 80.246,
+      "v_lat": 12.9835,
+      "v_lon": 80.2285,
+      "road_name": "OMR - Velachery Bypass Elevated",
+      "road_structure": "flyover",
+      "length_m": 3100.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "DEPOT_NDRF_TAMBARAM",
+      "v": "N_KATHIPARA",
+      "u_lat": 12.926,
+      "u_lon": 80.118,
+      "v_lat": 13.0068,
+      "v_lon": 80.203,
+      "road_name": "GST Road Flyover Corridor",
+      "road_structure": "flyover",
+      "length_m": 12800.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "DEPOT_NDRF_TAMBARAM",
+      "v": "N_Z4",
+      "u_lat": 12.926,
+      "u_lon": 80.118,
+      "v_lat": 12.918,
+      "v_lon": 80.088,
+      "road_name": "Mudichur-Tambaram Causeway",
+      "road_structure": "causeway",
+      "length_m": 3400.0,
+      "accessible": false,
+      "blocked_reason": "causeway_flooded_blocked"
+    },
+    {
+      "u": "DEPOT_GCC_KOYAMBEDU",
+      "v": "N_Z5",
+      "u_lat": 13.0785,
+      "u_lon": 80.209,
+      "v_lat": 13.073,
+      "v_lon": 80.195,
+      "road_name": "Koyambedu Inner Ring Flyover",
+      "road_structure": "flyover",
+      "length_m": 1700.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "DEPOT_GCC_KOYAMBEDU",
+      "v": "N_Z2",
+      "u_lat": 13.0785,
+      "u_lon": 80.209,
+      "v_lat": 13.0165,
+      "v_lon": 80.2245,
+      "road_name": "Madley Subway Link",
+      "road_structure": "subway",
+      "length_m": 7100.0,
+      "accessible": false,
+      "blocked_reason": "subway_flooded_blocked"
+    },
+    {
+      "u": "N_KATHIPARA",
+      "v": "N_Z2",
+      "u_lat": 13.0068,
+      "u_lon": 80.203,
+      "v_lat": 13.0165,
+      "v_lon": 80.2245,
+      "road_name": "Anna Salai - Saidapet Elevated Flyover",
+      "road_structure": "flyover",
+      "length_m": 2600.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "N_KATHIPARA",
+      "v": "N_Z5",
+      "u_lat": 13.0068,
+      "u_lon": 80.203,
+      "v_lat": 13.073,
+      "v_lon": 80.195,
+      "road_name": "Inner Ring Road Elevated (Jawaharlal Nehru Salai)",
+      "road_structure": "arterial_elevated",
+      "length_m": 7600.0,
+      "accessible": true,
+      "blocked_reason": "elevated_clear"
+    },
+    {
+      "u": "N_VELACHERY_BYPASS",
+      "v": "N_Z1",
+      "u_lat": 12.9835,
+      "u_lon": 80.2285,
+      "v_lat": 12.9785,
+      "v_lon": 80.2215,
+      "road_name": "Velachery-Taramani Underpass",
+      "road_structure": "underpass",
+      "length_m": 950.0,
+      "accessible": false,
+      "blocked_reason": "underpass_flooded_blocked"
+    },
+    {
+      "u": "N_Z1",
+      "v": "N_Z3",
+      "u_lat": 12.9785,
+      "u_lon": 80.2215,
+      "v_lat": 12.942,
+      "v_lon": 80.213,
+      "road_name": "Pallikaranai-Velachery Causeway",
+      "road_structure": "causeway",
+      "length_m": 4300.0,
+      "accessible": false,
+      "blocked_reason": "causeway_flooded_blocked"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "FAC-HOSP-1",
+      "name": "Velachery GCC Relief Centre & PHC",
+      "type": "relief_centre",
+      "lat": 12.9788,
+      "lon": 80.2225,
+      "zone_id": "Z1-Velachery",
+      "criticality": 0.95
+    },
+    {
+      "id": "FAC-HOSP-2",
+      "name": "Saidapet Govt Peripheral Hospital",
+      "type": "hospital",
+      "lat": 13.0172,
+      "lon": 80.2238,
+      "zone_id": "Z2-Adyar-Saidapet",
+      "criticality": 1.0
+    },
+    {
+      "id": "FAC-SUB-1",
+      "name": "Taramani-Pallikaranai 110kV Substation",
+      "type": "substation",
+      "lat": 12.9432,
+      "lon": 80.2145,
+      "zone_id": "Z3-Pallikaranai",
+      "criticality": 0.85
+    },
+    {
+      "id": "FAC-SHLT-1",
+      "name": "Mudichur-Tambaram GCC Relief School",
+      "type": "relief_centre",
+      "lat": 12.9188,
+      "lon": 80.0892,
+      "zone_id": "Z4-Mudichur-Tambaram",
+      "criticality": 0.9
+    },
+    {
+      "id": "FAC-WTP-1",
+      "name": "Koyambedu CMWSSB Pumping Station",
+      "type": "water_plant",
+      "lat": 13.0725,
+      "lon": 80.1962,
+      "zone_id": "Z5-Cooum-Koyambedu",
+      "criticality": 0.75
+    }
+  ],
+  "depots": [
+    {
+      "depot_id": "DEPOT_GCC_ADYAR",
+      "name": "GCC Adyar Relief Hub & CMWSSB Yard",
+      "node_id": "DEPOT_GCC_ADYAR",
+      "lat": 13.0065,
+      "lon": 80.256,
+      "inventory": {
+        "gcc_relief_team": 3,
+        "sdrf_ndrf_team": 2,
+        "inflatable_boat": 3,
+        "ambulance_108": 3,
+        "cmwssb_pump_team": 3,
+        "medical_unit": 2
+      }
+    },
+    {
+      "depot_id": "DEPOT_SDRF_OMR",
+      "name": "TNSDMA / TN SDRF & Fire-Rescue OMR Base",
+      "node_id": "DEPOT_SDRF_OMR",
+      "lat": 12.962,
+      "lon": 80.246,
+      "inventory": {
+        "gcc_relief_team": 2,
+        "sdrf_ndrf_team": 4,
+        "inflatable_boat": 5,
+        "ambulance_108": 3,
+        "cmwssb_pump_team": 3,
+        "medical_unit": 3
+      }
+    },
+    {
+      "depot_id": "DEPOT_NDRF_TAMBARAM",
+      "name": "NDRF 4th Bn Forward Staging & 108 Hub",
+      "node_id": "DEPOT_NDRF_TAMBARAM",
+      "lat": 12.926,
+      "lon": 80.118,
+      "inventory": {
+        "gcc_relief_team": 2,
+        "sdrf_ndrf_team": 4,
+        "inflatable_boat": 4,
+        "ambulance_108": 4,
+        "cmwssb_pump_team": 2,
+        "medical_unit": 3
+      }
+    },
+    {
+      "depot_id": "DEPOT_GCC_KOYAMBEDU",
+      "name": "GCC Koyambedu Relief Centre & CMWSSB Depot",
+      "node_id": "DEPOT_GCC_KOYAMBEDU",
+      "lat": 13.0785,
+      "lon": 80.209,
+      "inventory": {
+        "gcc_relief_team": 3,
+        "sdrf_ndrf_team": 2,
+        "inflatable_boat": 2,
+        "ambulance_108": 3,
+        "cmwssb_pump_team": 4,
+        "medical_unit": 2
+      }
+    }
+  ],
+  "restricted_airspace": {
+    "name": "Chennai International Airport (VOMM/MAA) DGCA Red Zone",
+    "lat": 12.99,
+    "lon": 80.1693,
+    "radius_m": 5000.0,
+    "note": "DGCA Digital Sky Red Zone \u2014 UAV operations prohibited without ATC clearance; all demo sorties routed outside."
+  }
+}
