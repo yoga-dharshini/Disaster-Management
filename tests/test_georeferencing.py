@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 
 import numpy as np
 import pytest
+
 from disaster_response.georeferencing import (
     RayHorizonError,
     distort_normalized,

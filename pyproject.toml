@@ -54,3 +54,6 @@ exclude = ["outputs", "build", "dist"]
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["disaster_response"]
