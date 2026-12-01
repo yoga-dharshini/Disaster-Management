@@ -1,8 +1,6 @@
 # Chennai Agentic Disaster Response
 
-[![CI](https://github.com/OWNER/chennai-agentic-disaster-response/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/OWNER/chennai-agentic-disaster-response/actions/workflows/ci.yml)
-
-> Replace `OWNER` in the CI badge after choosing the GitHub account that will host this repository.
+[![CI](https://github.com/yoga-dharshini/Disaster-Management/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yoga-dharshini/Disaster-Management/actions/workflows/ci.yml)
 
 **Chennai Agentic Disaster Response** is a single-origin, offline-first web demonstrator for the PromptWars × TechSpark concept: it combines synthetic UAV detections, simulated NavIC-first/multi-GNSS telemetry, SAR-like flood extent, approximate Chennai areas of interest, route accessibility, and explainable response prioritization in one FastAPI-served application. Run it with Docker Compose and open `http://localhost:8000`; all displayed scenario data and performance figures are explicitly marked synthetic.
 
@@ -15,8 +13,8 @@
 Requirements: Docker Engine/Desktop with the Compose plugin.
 
 ```sh
-git clone https://github.com/OWNER/chennai-agentic-disaster-response.git
-cd chennai-agentic-disaster-response
+git clone https://github.com/yoga-dharshini/Disaster-Management.git
+cd Disaster-Management
 docker compose up
 ```
 
